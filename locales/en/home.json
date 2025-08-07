@@ -1,0 +1,31 @@
+{
+    "browseByTags": "Browse by tags",
+    "discover": "Discover",
+    "favorite": "Favorite",
+    "genres": {
+        "action": "Action",
+        "adventure": "Adventure",
+        "animation": "Animation",
+        "comedy": "Comedy",
+        "crime": "Crime",
+        "documentary": "Documentary",
+        "drama": "Drama",
+        "family": "Family",
+        "fantasy": "Fantasy",
+        "history": "History",
+        "horror": "Horror",
+        "music": "Music",
+        "romance": "Romance",
+        "scienceFiction": "Science Fiction",
+        "thriller": "Thriller",
+        "tvMovie": "TV Movie",
+        "war": "War",
+        "western": "Western"
+    },
+    "myWatchlist": "My watchlist",
+    "nowPlaying": "Now playing",
+    "popular": "Popular",
+    "topRated": "Top rated",
+    "upcoming": "Upcoming",
+    "viewAll": "View all"
+}
